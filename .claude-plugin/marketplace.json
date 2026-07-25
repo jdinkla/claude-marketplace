@@ -32,7 +32,7 @@
         "source": "url",
         "url": "git@github.com:jdinkla/first-factory.git"
       },
-      "description": "A software factory: drives a product idea from an empty directory to a built, tested, QA'd implementation through gated agent stages — discover, specify (PRD + BDD/Cucumber), scaffold, plan with independent review, backlog-driven build loop, and final QA. Ships a verified Kotlin + Cucumber stack template."
+      "description": "A software factory: drives a product idea from an empty directory to a built, tested, QA'd implementation through gated agent stages — discover, specify (PRD + BDD/Cucumber), scaffold, plan with independent review, backlog-driven build loop, and final QA. Ships verified Kotlin + Cucumber, Rust + Cucumber, and TypeScript (Node) + Cucumber stack templates."
     },
     {
       "name": "demo-factory",
@@ -48,7 +48,7 @@
         "source": "url",
         "url": "git@github.com:jdinkla/website-factory.git"
       },
-      "description": "A website factory: drives a site idea from an empty directory to a published GitHub Pages site through gated stages — brief with a page inventory as definition of done, a human-gated design.html mock, a verified scaffold (lean-Jekyll or Astro+React-islands) with a Playwright shots harness, then a build → shoot → judge → refine loop where independent visual and editorial agents critique the rendered pages and the prose, capped rounds, human feel check, publish stage. Carries craft knowledge (typography, palette, Jekyll conventions, content pipelines, Astro islands) extracted from ~25 hand-built sites. Sibling of first-factory and demo-factory."
+      "description": "A website factory: drives a site idea from an empty directory to a published GitHub Pages site through gated stages — brief with a page inventory as definition of done, a human-gated design.html mock, a verified scaffold (lean-Jekyll or Astro+React-islands) with a Playwright shots harness, then a build → shoot → judge → refine loop where independent visual and editorial agents critique the rendered pages and the prose, capped rounds, human feel check, publish stage. A retro skill closes the outer loop in both directions: it mines the run journals of generated sites for fixes that recur and proposes concrete edits to the factory itself, then replays today's hardened floor against sites generated before it existed. Carries craft knowledge (typography, palette, Jekyll conventions, content pipelines, Astro islands) extracted from ~25 hand-built sites. Sibling of first-factory and demo-factory."
     },
     {
       "name": "sim-factory",
@@ -72,7 +72,7 @@
         "source": "url",
         "url": "git@github.com:jdinkla/visual-novel-generator.git"
       },
-      "description": "A visual novel generator: drives a fresh repo from a story idea to a playable Ink visual novel (terminal + browser) — brief with a branch outline and path list as definition of done, scaffold with the full Ink player framework and test harness, then a write → check → judge → refine loop where an independent editorial agent plays every path and critiques the prose, capped rounds, human read-through at the end. Optional GitHub Pages publish stage. Sibling of first-factory and demo-factory."
+      "description": "A visual novel generator: drives a fresh repo from a story idea to a playable Ink visual novel (terminal + browser) — brief with a branch outline and path list as definition of done, scaffold with the full Ink player framework and test harness, then a write → check → judge → refine loop where an independent editorial agent plays every path and critiques the prose, capped rounds, human read-through at the end. Two optional stages follow: an image stage that exports the story's scene beats and drives the polyptych narrative pipeline through three human gates, turning placeholder art into pre-rendered frames, and a GitHub Pages publish. Sibling of first-factory and demo-factory."
     }
   ]
 }

@@ -59,6 +59,14 @@
       "description": "A sim factory: drives a deterministic browser-sim idea (turn-based games, interactive models — TypeScript, no backend) from an empty directory to a playable, verified app through gated stages — brief with mission list and screen inventory as definitions of done, engine spec (PRD + BDD + missions), a human-gated design.html mock, a verified scaffold with a pure engine kernel and observation harness, then a two-phase build: hard-gated engine (floor + independent engine-reviewer) followed by a judged UI loop (visual + editorial agents, capped rounds, human play check). Missions are executable acceptance tests; a Playwright gate plays them through the real UI. Optional GitHub Pages publish. Sibling of first-factory, demo-factory, and website-factory."
     },
     {
+      "name": "dark-website-factory",
+      "source": {
+        "source": "url",
+        "url": "git@github.com:jdinkla/dark-website-factory.git"
+      },
+      "description": "A dark (lights-out) website factory for Jekyll sites: a person is present exactly twice — the brief at the start and the publish at the end — and every gate between them is held by an LLM judge on a pinned model floor. Brief, a design.html mock judged by a fable design agent instead of a human, scaffold, a build → shoot → judge → refine loop with independent visual and editorial agents and an explicit stall exit, then a stop: a screenshot contact sheet, a review packet and a running preview, built so one reviewer can approve or reject in ten minutes without reading the repo. Every generated site carries an append-only gate ledger recording what each gate caught — including the human's own catch at publish — which the retro skill reads across runs to find escapes and idle gates. Thin plugin: consults website-factory's craft knowledge and jekyll-lean template at runtime rather than vendoring copies."
+    },
+    {
       "name": "visual-novel-generator",
       "source": {
         "source": "url",

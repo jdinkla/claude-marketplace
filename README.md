@@ -122,7 +122,7 @@ MIT — see [LICENSE](LICENSE) if/when added.
 ## Codex catalog (private GitHub distribution)
 
 The same repository has a separate Codex catalog at `.agents/plugins/marketplace.json`, named
-`jdinkla-codex-marketplace`. Its first ported plugin is `website-factory`; the other catalog
+`jdinkla-codex-marketplace`. Its ported plugins are `website-factory` and `visual-novel-generator`; the other catalog
 entries remain Claude-only until their runtime assumptions have been adapted.
 
 After the factory's Codex manifest and this catalog have both been committed and pushed:
@@ -130,10 +130,12 @@ After the factory's Codex manifest and this catalog have both been committed and
 ```bash
 codex plugin marketplace add git@github.com:jdinkla/claude-marketplace.git
 codex plugin add website-factory@jdinkla-codex-marketplace
+codex plugin add visual-novel-generator@jdinkla-codex-marketplace
 ```
 
 Git/SSH must be authenticated for both this repository and each private plugin repository.
-Start a new Codex task after installation, then ask to use `$website-factory:site-factory`.
+Start a new Codex task after installation, then ask to use `$website-factory:site-factory`
+or `$visual-novel-generator:novel-brief` in the target project directory.
 Astra uses the same package as other Codex models.
 
 Refresh the catalog with `codex plugin marketplace upgrade jdinkla-codex-marketplace`, then

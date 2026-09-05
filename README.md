@@ -1,6 +1,6 @@
 # jdinkla-marketplace
 
-A personal [Claude Code](https://code.claude.com) plugin marketplace.
+A personal plugin marketplace for [Claude Code](https://code.claude.com) and Codex.
 
 A marketplace is a catalog of plugins (skills, slash commands, agents, hooks, MCP servers, LSP servers) that Claude Code users can install with one command. See the [official docs](https://code.claude.com/docs/en/plugin-marketplaces) for the full specification.
 
@@ -117,3 +117,34 @@ Avoid setting `version` in both `plugin.json` and the marketplace entry — `plu
 ## License
 
 MIT — see [LICENSE](LICENSE) if/when added.
+
+
+## Codex catalog (private GitHub distribution)
+
+The same repository has a separate Codex catalog at `.agents/plugins/marketplace.json`, named
+`jdinkla-codex-marketplace`. Its first ported plugin is `website-factory`; the other catalog
+entries remain Claude-only until their runtime assumptions have been adapted.
+
+After the factory's Codex manifest and this catalog have both been committed and pushed:
+
+```bash
+codex plugin marketplace add git@github.com:jdinkla/claude-marketplace.git
+codex plugin add website-factory@jdinkla-codex-marketplace
+```
+
+Git/SSH must be authenticated for both this repository and each private plugin repository.
+Start a new Codex task after installation, then ask to use `$website-factory:site-factory`.
+Astra uses the same package as other Codex models.
+
+Refresh the catalog with `codex plugin marketplace upgrade jdinkla-codex-marketplace`, then
+reinstall the plugin through the plugin browser and start a new task. An installed cache does
+not follow edits to a local source checkout.
+
+Each Codex entry points to its source repo using `source.source: "url"`, and includes
+`policy.installation`, `policy.authentication`, and `category`. Optional `ref` or `sha` can pin
+a release. Keep the existing Claude catalog's name unchanged. No public plugin submission is
+required for this private Git distribution.
+
+Validate JSON and the referenced plugin locally before pushing; `claude plugin validate .`
+validates the Claude catalog only. The factory includes its own portable validation commands.
+See the [official Codex plugin format](https://developers.openai.com/plugins/build/plugins).

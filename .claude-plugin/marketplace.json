@@ -72,7 +72,7 @@
         "source": "url",
         "url": "git@github.com:jdinkla/visual-novel-generator.git"
       },
-      "description": "A visual novel generator: drives a fresh repo from a story idea to a playable Ink visual novel (terminal + browser) — brief with a branch outline and path list as definition of done, scaffold with the full Ink player framework and test harness, then a write → check → judge → refine loop where an independent editorial agent plays every path and critiques the prose, capped rounds, human read-through at the end. Two optional stages follow: an image stage that exports the story's scene beats and drives the polyptych narrative pipeline through three human gates, turning placeholder art into pre-rendered frames, and a GitHub Pages publish. Sibling of first-factory and demo-factory."
+      "description": "Generate RenPy visual novels for desktop and browser: a brief with a branch outline and required paths, a native RenPy scaffold with save/load, menus and ending galleries, and a write, test, review and refine loop with independent editorial review. Optional scene art uses the Polyptych narrative pipeline through three human gates. Build desktop applications and a browser/PWA release from the same story, with optional GitHub Pages publishing."
     }
   ]
 }

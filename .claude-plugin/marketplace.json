@@ -27,10 +27,10 @@
       "description": "Prompts for software architecture, DDD, ADRs, QA, and content processing: ADR create/refine/review, DDD analysis, tech-debt & test audits, session handover, repo setup (just, backlog), and markdown summarize/condense/translate. 15 slash commands."
     },
     {
-      "name": "first-factory",
+      "name": "bdd-factory",
       "source": {
         "source": "url",
-        "url": "git@github.com:jdinkla/first-factory.git"
+        "url": "git@github.com:jdinkla/bdd-factory.git"
       },
       "description": "A software factory: drives a product idea from an empty directory to a built, tested, QA'd implementation through gated agent stages — discover, specify (PRD + BDD/Cucumber), scaffold, plan with independent review, backlog-driven build loop, and final QA. Ships verified Kotlin + Cucumber, Rust + Cucumber, and TypeScript (Node) + Cucumber stack templates."
     },

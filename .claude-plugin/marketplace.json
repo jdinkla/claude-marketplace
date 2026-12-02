@@ -24,7 +24,7 @@
         "source": "url",
         "url": "https://github.com/jdinkla/software-craft.git"
       },
-      "description": "Prompts for software architecture, DDD, ADRs, QA, and content processing: ADR create/refine/review, DDD analysis, tech-debt & test audits, session handover, repo setup (just, backlog), and markdown summarize/condense/translate. 15 slash commands."
+      "description": "Prompts for software architecture, DDD, ADRs, QA, and content processing: ADR create/refine/review, arc42 documentation, DDD analysis, tech-debt & test audits, session handover, repo setup (just, backlog), and markdown summarize/condense/translate. 16 slash commands."
     },
     {
       "name": "bdd-factory",

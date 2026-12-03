@@ -7,7 +7,7 @@ A marketplace is a catalog of plugins (skills, slash commands, agents, hooks, MC
 ## Install this marketplace
 
 ```shell
-/plugin marketplace add jdinkla/claude-marketplace
+/plugin marketplace add jdinkla/agent-plugins
 ```
 
 Then browse and install plugins:
@@ -128,7 +128,7 @@ entries remain Claude-only until their runtime assumptions have been adapted.
 After the factory's Codex manifest and this catalog have both been committed and pushed:
 
 ```bash
-codex plugin marketplace add git@github.com:jdinkla/claude-marketplace.git
+codex plugin marketplace add git@github.com:jdinkla/agent-plugins.git
 codex plugin add website-factory@jdinkla-codex-marketplace
 codex plugin add visual-novel-generator@jdinkla-codex-marketplace
 ```
